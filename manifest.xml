@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+    <ID>probably_cargonia</ID>
+    <Name>Probably Cargonia</Name>
+    <Author>Mooncake</Author>
+    <ModVersion>1.0</ModVersion>
+    <Description>A ss14/13 inspired expansion mod with gambling included. All hail Cargonia.</Description>
+    <GameVersions>
+        <Version>1.0.0</Version>
+    </GameVersions>
+    <Prerequisites />
+    <Assemblies>
+        <Assembly>ProbablyCargonia.dll</Assembly>
+    </Assemblies>
+    <Capabilities />
+</Manifest>
