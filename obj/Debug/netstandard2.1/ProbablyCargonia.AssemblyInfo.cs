@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProbablyCargonia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fa3f51603d64d3e6ed962447b64b3880d76446f6")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProbablyCargonia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProbablyCargonia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

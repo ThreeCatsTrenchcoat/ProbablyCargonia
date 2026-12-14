@@ -1,6 +1,6 @@
 ﻿namespace ProbablyCargonia.Contents.Items;
 
-public class ElementTestCrate
+public class ElementTestCrate:PreBuildChemHelper
 {
     public static GameItem CreateElementCrate()
     {
@@ -17,10 +17,63 @@ public class ElementTestCrate
         item.onActivateSlotItemFunc = (GameItem curItem, GameInventory curInv, SlotMarker marker) =>
         {
             item.Destroy();
-            GraphUtils.EmporiumTryAdd(curInv, ElementBuilder.CreateElementCarbonItem());
-            GraphUtils.EmporiumTryAdd(curInv, ContainerBuilder.CreateVialContainer(5, "bicardine"));
-            GraphUtils.EmporiumTryAdd(curInv, ContainerBuilder.CreateVialContainer(10, "aloxadone"));
+            GraphUtils.EmporiumTryAdd(curInv, CreateElementCarbonItem());
+            GraphUtils.EmporiumTryAdd(curInv, CreateTestBicaridineItem());
+            GraphUtils.EmporiumTryAdd(curInv, CreateElementPotassiumItem());
+            GraphUtils.EmporiumTryAdd(curInv, CreateElementNitrogenItem());
+            GraphUtils.EmporiumTryAdd(curInv, CreateElementSiliconItem());
         };
         return item;
+    }
+    
+    // Consumable Item Example
+    public static GameItem CreateElementCarbonItem()
+    {
+        GameItem gameItem = DirectoryMaster.Item("med_bottle_small_pink");
+        gameItem.name = "Carbon Bottle";
+        WaterHelper.AddLiquid(gameItem, "element_carbon_liquid", 150000);
+        AudioHelper.InitPlasticContainer(gameItem);
+        SetImpurity(gameItem, 0, 0);
+        return gameItem;
+    }
+    
+    public static GameItem CreateElementSiliconItem()
+    {
+        GameItem gameItem = DirectoryMaster.Item("med_bottle_small_pink");
+        gameItem.name = "Carbon Bottle";
+        WaterHelper.AddLiquid(gameItem, "element_silicon_liquid", 150000);
+        AudioHelper.InitPlasticContainer(gameItem);
+        SetImpurity(gameItem, 0, 0);
+        return gameItem;
+    }
+    
+    public static GameItem CreateElementPotassiumItem()
+    {
+        GameItem gameItem = DirectoryMaster.Item("med_bottle_small_pink");
+        gameItem.name = "Carbon Bottle";
+        WaterHelper.AddLiquid(gameItem, "element_potassium_liquid", 150000);
+        AudioHelper.InitPlasticContainer(gameItem);
+        SetImpurity(gameItem, 0, 0);
+        return gameItem;
+    }
+    
+    public static GameItem CreateElementNitrogenItem()
+    {
+        GameItem gameItem = DirectoryMaster.Item("med_bottle_small_pink");
+        gameItem.name = "Carbon Bottle";
+        WaterHelper.AddLiquid(gameItem, "element_nitrogen_liquid", 150000);
+        AudioHelper.InitPlasticContainer(gameItem);
+        SetImpurity(gameItem, 0, 0);
+        return gameItem;
+    }
+    
+    public static GameItem CreateTestBicaridineItem()
+    {
+        GameItem gameItem = DirectoryMaster.Item("med_bottle_small_pink");
+        gameItem.name = "Bicaridine Bottle";
+        WaterHelper.AddLiquid(gameItem, "medicine_bicaridine_liquid", 150000);
+        AudioHelper.InitPlasticContainer(gameItem);
+        SetImpurity(gameItem, 0, 0);
+        return gameItem;
     }
 }

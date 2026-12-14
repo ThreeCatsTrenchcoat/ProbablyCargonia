@@ -8,7 +8,8 @@
     <GameVersions>
         <Version>1.0.0</Version>
     </GameVersions>
-    <Prerequisites />
+    <Prerequisites>
+    </Prerequisites>
     <Assemblies>
         <Assembly>ProbablyCargonia.dll</Assembly>
     </Assemblies>

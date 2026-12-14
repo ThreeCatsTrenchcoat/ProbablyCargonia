@@ -4,7 +4,19 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7f5a9903-2079-4aab-80e9-111b9c693558" name="Changes" comment="Added medicine and sprites" />
+    <list default="true" id="7f5a9903-2079-4aab-80e9-111b9c693558" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Contents/Helpers/ChemHelper.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Contents/Liquid/LiquidDictionary.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Contents/Machines/ChemMixer.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.ProbablyCargonia.dir/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ProbablyCargonia.dir/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Class1.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ProbablyCargonia.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Contents/Items/ElementBuilder.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Contents/Items/ElementTestCrate.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Contents/Items/ElementTestCrate.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProbablyCargonia.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/ProbablyCargonia.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/manifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/manifest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/netstandard2.1/ProbablyCargonia.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/netstandard2.1/ProbablyCargonia.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/obj/Debug/netstandard2.1/ProbablyCargonia.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/obj/Debug/netstandard2.1/ProbablyCargonia.AssemblyInfoInputs.cache" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,8 +25,27 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "ThreeCatsTrenchcoat"
+  }
+}]]></component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="922e4d8d-3834-4bf8-8061-c2b9e20baa48" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/ThreeCatsTrenchcoat/ProbablyCargonia",
+    "accountId": "922e4d8d-3834-4bf8-8061-c2b9e20baa48"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="mock://C:/Program Files (x86)/Steam/steamapps/common/Probably Stolen/Modding/ProbablyCargonia/Class1.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/obj/Debug/netstandard2.1/.NETStandard,Version=v2.1.AssemblyAttributes.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/9b338c6b82bc46dba4583c72e76e2590527500/6b/3706caf1/GameItem.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/9b338c6b82bc46dba4583c72e76e2590527500/a4/6d528396/ModLog.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/9b338c6b82bc46dba4583c72e76e2590527500/df/6fc152f2/WaterHelper.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProjectColorInfo"><![CDATA[{
@@ -22,7 +53,9 @@
   "associatedIndex": 6
 }]]></component>
   <component name="ProjectId" id="3NSEKLALMMmAmASO1epibCNyPdw" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -63,7 +96,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1780645771057</updated>
-      <workItem from="1797232006121" duration="546000" />
+      <workItem from="1797232006121" duration="20779000" />
     </task>
     <task id="LOCAL-00001" summary="Added medicine and sprites">
       <option name="closed" value="true" />
@@ -73,7 +106,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797232525197</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="git">
+      <option name="closed" value="true" />
+      <created>1797232565293</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797232565293</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -98,6 +139,7 @@
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="Added medicine and sprites" />
-    <option name="LAST_COMMIT_MESSAGE" value="Added medicine and sprites" />
+    <MESSAGE value="git" />
+    <option name="LAST_COMMIT_MESSAGE" value="git" />
   </component>
 </project>

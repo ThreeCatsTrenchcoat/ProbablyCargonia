@@ -1,12 +1,13 @@
 ﻿using System;
 using System.Collections.Generic;
+using ProbablyCargonia.Contents.Helpers;
 using ProbablyCargonia.Contents.Items;
+using ProbablyCargonia.Contents.Liquid;
+using ProbablyCargonia.Contents.Machines;
 
 namespace ProbablyCargonia
 {
-    public class Class1
-    {
-        public class ProbablyCargonia : IMod
+    public class ProbablyCargonia : IMod
     {
         private ModLog log;
 
@@ -119,6 +120,13 @@ namespace ProbablyCargonia
                 //toxins
                 
                 //misc
+                
+                
+                //machines
+                modItemDirectory.Add("cargonia_chem_mixer", ChemMixer.CreateChemMixer);
+                
+                //recipies
+                ChemHelper.InitMixerRecipes();
             };
 
             // Add what dr. jackson might have in stock
@@ -131,7 +139,20 @@ namespace ProbablyCargonia
         public void OnEnable()
         {
             log.Log("Learner Mod enabled. Enjoy!");
-            log.Log("Loading element liquids");
+            log.Log("Loading liquids");
+            log.Log(LiquidDictionary.InitLiquidElement()[0]);
+            foreach (Liquid liquid in LiquidDictionary.InitLiquidElement())
+            {
+                LiquidDictionary.RegisterLiquid(liquid);
+            }
+            foreach (Liquid liquid in LiquidDictionary.InitLiquidMedicine())
+            {
+                LiquidDictionary.RegisterLiquid(liquid);
+            }
+            foreach(KeyValuePair<string, Liquid> liquid in Liquid.LiquidDict)
+            {
+                log.Log(liquid.Key);
+            }
 
         }
         public void OnDisable()
@@ -173,6 +194,5 @@ namespace ProbablyCargonia
             Liquid.LiquidDict[liquid.identifier] = liquid;
             //return liquid;
         }
-    }
     }
 }

@@ -26,7 +26,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Contents\Liquid\" />
     <Folder Include="Contents\NPCs\" />
   </ItemGroup>
 
