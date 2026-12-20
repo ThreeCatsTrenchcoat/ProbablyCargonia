@@ -121,12 +121,20 @@ namespace ProbablyCargonia
                 
                 //misc
                 
+                //reagent items
+                //ore
+                modItemDirectory.Add("copper_ore", ReagentSourceDictionary.CreateOxygenCanItem);
+                //ingot/dust
+                modItemDirectory.Add("copper_ingot", ReagentSourceDictionary.CreateCopperIngotItem);
+                //gas can
+                modItemDirectory.Add("oxygen_can", ReagentSourceDictionary.CreateOxygenCanItem);
                 
                 //machines
                 modItemDirectory.Add("cargonia_chem_mixer", ChemMixer.CreateChemMixer);
                 
                 //recipies
                 ChemHelper.InitMixerRecipes();
+                ReagentHelper.InitReagentData();
             };
 
             // Add what dr. jackson might have in stock
@@ -140,12 +148,8 @@ namespace ProbablyCargonia
         {
             log.Log("Learner Mod enabled. Enjoy!");
             log.Log("Loading liquids");
-            log.Log(LiquidDictionary.InitLiquidElement()[0]);
-            foreach (Liquid liquid in LiquidDictionary.InitLiquidElement())
-            {
-                LiquidDictionary.RegisterLiquid(liquid);
-            }
-            foreach (Liquid liquid in LiquidDictionary.InitLiquidMedicine())
+            //log.Log(LiquidDictionary.InitLiquidElement()[0]);
+            foreach (Liquid liquid in LiquidDictionary.InitLiquids())
             {
                 LiquidDictionary.RegisterLiquid(liquid);
             }

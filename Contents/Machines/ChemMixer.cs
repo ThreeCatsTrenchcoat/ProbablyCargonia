@@ -6,8 +6,6 @@ namespace ProbablyCargonia.Contents.Machines;
 
 public class ChemMixer
 {
-    private ModLog log;
-
     public static GameItem CreateChemMixer()
     {
         (MachineryPanelRow, PixelWindow, GameGridInventory, GameSlotInventory, MachineryButton)
@@ -27,8 +25,8 @@ public class ChemMixer
             .SetContentWindow(itemWindow)
             .SetSpriteAndShape("Items/items_tool2", "printer_off");
         
-        machine.name = "ChemMixer 9000";
-        machine.shortDescription = "A machine that mixes chemicals to create compounds.";
+        machine.name = "ChemMaster 3000";
+        machine.shortDescription = "A machine that mixes chemicals to synthesize compounds. Is unable to make water.";
         machine.flavorText = "";
         
 

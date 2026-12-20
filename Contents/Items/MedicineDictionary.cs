@@ -311,7 +311,7 @@ public class MedicineDictionary
     {
         GameItem item = ItemDirectory.CreateEmptyItem()
             .SetSpriteAndShapeFromMod("probably_cargonia", "medicine_ethyloxyephedrine");
-        item.name = "Ethyloxyephedrine Injector";
+        item.name = "Ethyloxyephedrine Vial";
         item.shortDescription = "A mildly unstable medicine derived from desoxyephedrine, primarily used to combat narcolepsy.";
         item.flavorText = "A mildly unstable medicine derived from desoxyephedrine, primarily used to combat narcolepsy.";
         item.SetGameItemType(TypeHelper.MEDICAL);
@@ -333,7 +333,7 @@ public class MedicineDictionary
     {
         GameItem item = ItemDirectory.CreateEmptyItem()
             .SetSpriteAndShapeFromMod("probably_cargonia", "medicine_ethylredoxrazine");
-        item.name = "Ethylredoxrazine Pill";
+        item.name = "Ethylredoxrazine Syrup Packet";
         item.shortDescription = "Takes the fun out of drinking.";
         item.flavorText = "Neutralises the effects of alcohol in the blood stream. Though it is commonly needed, it is rarely requested.";
         item.SetGameItemType(TypeHelper.MEDICAL);
@@ -660,7 +660,7 @@ public class MedicineDictionary
     public static GameItem CreatePhalanximineItem()
     {
         GameItem item = ItemDirectory.CreateEmptyItem()
-            .SetSpriteAndShapeFromMod("probably_cargonia", "medicine_phalanxmine");
+            .SetSpriteAndShapeFromMod("probably_cargonia", "medicine_phalanximine");
         item.name = "Phalanximine Spray";
         item.shortDescription = "Smells horrible.";
         item.flavorText = "An advanced chemical used in the treatment of cancer. Causes moderate radiation poisoning, acid burns, and vomiting on organics. Can potentially remove the death gene on plants.";
@@ -671,7 +671,7 @@ public class MedicineDictionary
     public static GameItem CreatePhalanximineBoxItem()
     {
         GameItem item = ItemDirectory.CreateEmptyItem()
-            .SetSpriteAndShapeFromMod("probably_cargonia", "medicine_phalanxmine_box");
+            .SetSpriteAndShapeFromMod("probably_cargonia", "medicine_phalanximine_box");
         item.name = "Phalanximine Vial";
         item.shortDescription = "Smells horrible.";
         item.flavorText = "An advanced chemical used in the treatment of cancer. Causes moderate radiation poisoning, acid burns, and vomiting on organics. Can potentially remove the death gene on plants.";

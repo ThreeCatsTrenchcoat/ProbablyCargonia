@@ -1,4 +1,6 @@
-﻿namespace ProbablyCargonia.Contents.Items;
+﻿using ProbablyCargonia.Contents.Helpers;
+
+namespace ProbablyCargonia.Contents.Items;
 
 public class ElementTestCrate:PreBuildChemHelper
 {
@@ -17,11 +19,15 @@ public class ElementTestCrate:PreBuildChemHelper
         item.onActivateSlotItemFunc = (GameItem curItem, GameInventory curInv, SlotMarker marker) =>
         {
             item.Destroy();
-            GraphUtils.EmporiumTryAdd(curInv, CreateElementCarbonItem());
-            GraphUtils.EmporiumTryAdd(curInv, CreateTestBicaridineItem());
-            GraphUtils.EmporiumTryAdd(curInv, CreateElementPotassiumItem());
-            GraphUtils.EmporiumTryAdd(curInv, CreateElementNitrogenItem());
-            GraphUtils.EmporiumTryAdd(curInv, CreateElementSiliconItem());
+            //GraphUtils.EmporiumTryAdd(curInv, CreateElementCarbonItem());
+            //GraphUtils.EmporiumTryAdd(curInv, CreateTestBicaridineItem());
+            //GraphUtils.EmporiumTryAdd(curInv, CreateElementPotassiumItem());
+            //GraphUtils.EmporiumTryAdd(curInv, CreateElementNitrogenItem());
+            //GraphUtils.EmporiumTryAdd(curInv, CreateElementSiliconItem());
+            GraphUtils.EmporiumTryAdd(curInv, ReagentSourceDictionary.CreateOxygenCanItem());
+            GameItem highOxygen = ReagentSourceDictionary.CreateOxygenCanItem();
+            ReagentHelper.SetReagentGrade(highOxygen, "oxygen_can", 1);
+            GraphUtils.EmporiumTryAdd(curInv, highOxygen);
         };
         return item;
     }
@@ -71,6 +77,16 @@ public class ElementTestCrate:PreBuildChemHelper
     {
         GameItem gameItem = DirectoryMaster.Item("med_bottle_small_pink");
         gameItem.name = "Bicaridine Bottle";
+        WaterHelper.AddLiquid(gameItem, "medicine_bicaridine_liquid", 150000);
+        AudioHelper.InitPlasticContainer(gameItem);
+        SetImpurity(gameItem, 0, 0);
+        return gameItem;
+    }
+    
+    public static GameItem CreateHighOxygenCan()
+    {
+        GameItem gameItem = ReagentSourceDictionary.CreateOxygenCanItem();
+        gameItem.name = "Oxygen Canister";
         WaterHelper.AddLiquid(gameItem, "medicine_bicaridine_liquid", 150000);
         AudioHelper.InitPlasticContainer(gameItem);
         SetImpurity(gameItem, 0, 0);
